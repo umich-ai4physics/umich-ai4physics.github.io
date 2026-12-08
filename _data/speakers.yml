@@ -109,7 +109,22 @@
   name: Yuan-Sen Ting
   url: https://www.ysting.space/
   affiliation: Dept. of Astronomy, The Ohio State University
-  title: "TBD"
+  title: "Representations, Not Recipes: What Foundation Models in Astronomy Should Learn"
+  abstract: |
+  A representation is a short list of numbers that a model uses to describe an observation.
+  A good representation keeps the physics behind the data and stays useful when the instrument,
+  the population or the task changes. 
+  Such a representation could show us the physical processes 
+  that drive the systems we study. It also allows few shot and zero shot learning, 
+  in which a new task needs few or zero labelled examples. In astronomy, labels are 
+  often scarce or uncertain, because they come from expensive observations or imperfect physical models. 
+  A foundation model should learn such a representation from large amounts of unlabelled data. 
+  After the success of large language models, the term spread quickly in astronomy, 
+  where it now often names the recipe instead of the goal. Direct borrowing of this recipe has so far had limited success. 
+  Because astronomy has much less data than language, progress will need new ideas as well as more scale. 
+  Other fields of AI with little data, such as physical AI and world models, have explored different directions. 
+  I show that one of these ideas, the Joint Embedding Predictive Architecture (JEPA), 
+  makes some progress toward this kind of representation.
 
 #- date: 2026-12-16
 #  note: "No seminar — fall break"
